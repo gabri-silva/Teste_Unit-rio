@@ -1,3 +1,5 @@
+#calcular idade
+#cauclar dias passados
 from datetime import date, timedelta
 
 import pytest
